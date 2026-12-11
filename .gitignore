@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+
+# Puzzle inputs are personal; Advent of Code asks that they not be shared publicly
+inputs/*
+!inputs/.gitkeep
+
+# Local secrets
+.env
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
